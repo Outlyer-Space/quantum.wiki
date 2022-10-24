@@ -1,6 +1,6 @@
 You can run Quantum in either production, developer, or debug mode:
 
-###Production Mode###
+### Production Mode
 
 * app runs source code inside the docker container
 * security credentials passed via environment at startup
