@@ -3,13 +3,13 @@ This guide covers how to contribute to the development of Quantum. Please use Gi
 * Ensure it hasn't been previously reported by searching [Issues](./quantum/issues).
 * If you open a new issue, use a descriptive title, steps to reproduce, expected and actual behavior. Include code samples, screenshots wherever needed.
 
-## Pre-requisites
+# Pre-requisites
 
 * Install Git, e.g. `yum install -y git`
 * Install Docker (https://docs.docker.com/engine/installation/)
 * Install MongoDB on your desktop/server (https://docs.mongodb.com/manual/administration/install-community/).
 
-## Style Guides
+# Style Guides
 Please run ESLint on your files and resolve any issues:
 
 `$ cd quantum/node`
@@ -22,7 +22,7 @@ Additional style guidance can be found here:
 * [CSS+JS Guide](https://github.com/airbnb/javascript/tree/master/css-in-javascript)
 * [HTML5 Guide](https://www.w3schools.com/html/html5_syntax.asp)
 
-## Folder Structure
+# Folder Structure
 
     quantum
     |
@@ -67,7 +67,7 @@ Additional style guidance can be found here:
     |- stop.sh                               : stop docker container / application
 
 
-## Clone the Repositories
+# Clone the Repositories
 Clone the Quantum github repository in a single folder, such as ~/repositories
 
     cd ~
@@ -99,7 +99,7 @@ Notes:
 
         mongodb://<host IP address>:<host port>/<database name>
 
-## Building new features/bug fixes for Quantum
+# Building new features/bug fixes for Quantum
 1. Create your own branch
 
         git checkout -b <your_branch_name>
