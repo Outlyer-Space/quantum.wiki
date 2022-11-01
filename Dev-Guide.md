@@ -3,7 +3,7 @@ This guide covers how to contribute to the development of Quantum. Please use Gi
 * Ensure it hasn't been previously reported by searching [Issues](./quantum/issues).
 * If you open a new issue, use a descriptive title, steps to reproduce, expected and actual behavior. Include code samples, screenshots wherever needed.
 
-# Pre-requisites
+# Pre-requisites / Dev Setup
 
 * Install Git, e.g. `yum install -y git`
 * Install Docker (https://docs.docker.com/engine/installation/)
