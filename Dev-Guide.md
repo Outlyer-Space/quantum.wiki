@@ -67,6 +67,39 @@ Additional style guidance can be found here:
     |- stop.sh                               : stop docker container / application
 
 
+# Code Structure
+
+    start.sh
+    |- ./node/server.js
+        |- ./node/config/config.js
+        |- ./node/server/lib/app.js
+        |- ./node/server/lib/mongo.js
+        |- ./node/server/lib/oidc.js
+        |- ./node/server/routes.js
+          |
+          |- ./node/views/index.ejs
+          |
+          |- ./node/views/dashboard.ejs
+            |
+            |- ./node/app/js/components/homepage/homepage.js
+            |- ./node/app/js/components/homepage/userSettings.js
+            |- ./node/app/js/components/homepage/adminMenu.js
+            |- ./node/app/js/components/procedures/procedure.js
+            |- ./node/app/js/components/sections/section.js
+            |- ./node/app/js/components/runIndex/running.js
+            |- ./node/app/js/components/archivedIndex/archived.js
+            |- ./node/app/js/components/runIndex/running.js
+            |- ./node/app/js/components/archivedIndex/archivedInstance.js
+            |- ./node/app/js/components/runIndex/runningInstance.js
+            |- ./node/app/js/components/rightSidebar/rightSidebar.js
+            |- ./node/app/js/components/sections/preview.js
+            |- ./node/app/js/components/procedures/uploads.js
+            |
+            |- ./node/app/js/services/userService.js
+            |- ./node/app/js/services/procedureService.js
+            |- ./node/app/js/services/timeService.js
+            |- ./node/app/js/services/dashboardService.js
+
 # DevOps Work Flow
 Clone the Quantum github repository in a single folder, such as ~/repositories
 
