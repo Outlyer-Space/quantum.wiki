@@ -67,7 +67,7 @@ Additional style guidance can be found here:
     |- stop.sh                               : stop docker container / application
 
 
-# Clone the Repositories
+# DevOps Work Flow
 Clone the Quantum github repository in a single folder, such as ~/repositories
 
     cd ~
@@ -75,7 +75,7 @@ Clone the Quantum github repository in a single folder, such as ~/repositories
     cd repositories
     git clone https://github.com/AudacySpace/quantum.git
 
-## Build and Run Docker container for Quantum
+## Build/Run Docker Container
 Follow steps to build and deploy the container on localhost. Shared Drives feature of Docker is used to create a developer environment, where in the changes in your code are reflected on the docker container running locally on your computer.
 
     cd ~/repositories/quantum
@@ -99,7 +99,7 @@ Notes:
 
         mongodb://<host IP address>:<host port>/<database name>
 
-# Building new features/bug fixes for Quantum
+## Building new features
 1. Create your own branch
 
         git checkout -b <your_branch_name>
