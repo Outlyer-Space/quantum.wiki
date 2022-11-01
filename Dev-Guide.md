@@ -1,4 +1,4 @@
-This guide covers how you can contribute to the development of Quantum. Please use GitHub Issue Tracking for issues, bug reports, feature requests, etc. To make a submission, 
+This guide covers how to contribute to the development of Quantum. Please use GitHub Issue Tracking for issues, bug reports, feature requests, etc. To make a submission, 
 
 * Ensure it hasn't been previously reported by searching [Issues](./quantum/issues).
 * If you open a new issue, use a descriptive title, steps to reproduce, expected and actual behavior. Include code samples, screenshots wherever needed.
@@ -10,7 +10,12 @@ This guide covers how you can contribute to the development of Quantum. Please u
 * Install MongoDB on your desktop/server (https://docs.mongodb.com/manual/administration/install-community/).
 
 ### Style Guides
-We're not super strict on style guides, but as Quantum grows and we increasingly automate the DevOps / QA processes, consistent coding style is important. To future proof your code, please consult the following guidelines:
+Please run ESLint on your files and resolve any issues:
+
+`$ cd quantum/node`
+`$ npx eslint <filename>`
+
+Additional style guidance can be found here:
 
 * [Angular v1 Guide](https://github.com/johnpapa/angular-styleguide/blob/master/a1/README.md)
 * [Javascript Guide](https://google.github.io/styleguide/jsguide.html)
@@ -18,24 +23,49 @@ We're not super strict on style guides, but as Quantum grows and we increasingly
 * [HTML5 Guide](https://www.w3schools.com/html/html5_syntax.asp)
 
 ### Folder Structure
-* /app - Application folder (Frontend)
-  * /app/css - stores CSS files of the application
-  * /app/fonts - stores fonts of the application
-  * /app/js - AngularJS folder
-  * /app/js/components - stores all AngularJS components like index pages, procedures, sections
-  * /app/js/controllers - stores the main controller
-  * /app/js/services - stores all AngularJS services used by componentsfor code modularity.
-  * /app/media - stores logos, icons, background images used in the application
-  * /app/scripts - stores JS scripts(Bootstrap, etc.)
-  * /app/views - stores the HTML pages rendered with EJS
-* /config - stores server-side environment configuration files
-* /nginx - stores nginx configuration
-* /server - NodeJS server folder
-  * /server/controllers - stores definitions of the API route controller functions
-  * /server/models - stores MongoDB schema models
-  * /server/routes.js - stores the API routes for the application
-* /test - stores mocha unit tests for the API routes
-* /testfiles - stores example procedures for Quantum.
+
+    quantum
+    |
+    |- docker                               : docker build files
+    |
+    |- node                                 : quantum NodeJS application
+    |  |- app                               : frontend app
+    |  |  |- css                            : CSS style files
+    |  |  |- fonts                          : fonts files
+    |  |  |- js                             : AngularJS folder
+    |  |  |  |- components                  : AngularJS components
+    |  |  |  |- controllers                 : the main controller
+    |  |  |  |- services                    : AngularJS services
+    |  |  |    
+    |  |  |- media                          : logos, icons, images
+    |  |  |- scripts                        : JS scripts(Bootstrap, etc.)
+    |  |  |- views                          : HTML pages rendered with EJS
+    |  |
+    |  |- config
+    |  |  |- config.js                      : dynamic config from environment
+    |  |  |- role.js                        : defines available operator roles
+    |  |
+    |  |- server                            : backend server
+    |  |  |- controllers                    : API route controller functions
+    |  |  |- models                         : MongoDB schema models
+    |  |  |- routes.js                      : API routes for the application
+    |  |  
+    |  |- package.json                      : package requirements (install with "npm install")
+    |
+    |- proxy
+    |  |-apache.conf                        : apache host proxy config
+    |  |-nginx.conf                         : nginx  host proxy config
+    |
+    |- test                                 : test framework (karma) & example procedures
+    |
+    |- LICENSE
+    |- README.md
+    |
+    |- secrets.env                           : db & oidc access credentials (saved to env)
+    |- setup.s                               : install prereqs & build image (requires sudo)
+    |- start.sh                              : start docker container / application
+    |- stop.sh                               : stop docker container / application
+
 
 ### Clone the Repositories
 Clone the Quantum github repository in a single folder, such as ~/repositories
