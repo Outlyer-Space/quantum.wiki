@@ -82,6 +82,8 @@ Additional style guidance can be found here:
           |- ./node/views/dashboard.ejs
             |
             |- ./node/app/js/components/homepage/homepage.js
+            |  |- ./node/app/js/components/homepage/homepage.html
+            |
             |- ./node/app/js/components/homepage/userSettings.js
             |- ./node/app/js/components/homepage/adminMenu.js
             |- ./node/app/js/components/procedures/procedure.js
