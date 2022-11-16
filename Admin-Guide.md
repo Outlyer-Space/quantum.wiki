@@ -1,11 +1,37 @@
 This page documents how to install and admin Quantum. 
 
-# Deployment Modes
-You can run Quantum in either production, developer, or debug mode:
+# minimal dev setup
 
-* Production Mode - app runs source code inside the docker container
-* Developer Mode - app runs source code from host shared volume inside docker
-* Debug Mode - app runs locally on the host
+ * install mongdb on localhost
+ * clone the github repo
+ * run ./start.sh debug
+
+# minimal use setup
+
+ * setup mongodb server (e.g. Atlas)
+ * clone the github repo
+ * create secrets.env from template
+ * configure proxy server
+ * run ./start.sh pm2
+
+# production setup (single server)
+
+ * setup mongodb server (e.g. Atlas)
+ * clone the github repo
+ * run ./setup.sh to buiild docker image
+ * create secrets.env from template
+ * configure proxy server
+ * run ./start docker
+
+# production setup (server cluster)
+
+ * setup mongodb server (e.g. Atlas)
+ * clone the github repo
+ * run ./setup.sh to buiild docker image
+ * upload image to container service
+ * create secrets.env from template
+ * configure proxy server / ALB
+ * deploy container instances
 
 # Authentication & Secrets
 Works with Microsoft (AzureAD), Google, or email/pwd stored in MongoDB. 
