@@ -4,14 +4,16 @@ This page documents how to install and admin Quantum.
 
 There are four different ways to run the application using the scripts included in the repo. 
 
-### minimal dev setup (NodeJS + MongDB)
+### minimal dev setup
+_NodeJS + MongDB_
 
  * install mongdb on localhost https://www.mongodb.com/docs/manual/installation/
  * clone the github repo: `git clone https://github.com/Xenon130/quantum.git`
  * run `./start.sh debug`
  * use `Ctrl-C` to shutdown
 
-### minimal use setup (Proxy + PM2 + NodeJS + MongDB)
+### minimal use setup
+_Proxy + PM2 + NodeJS + MongDB_
 
  * setup mongodb server / service (e.g. Atlas)
  * clone the github repo: `git clone https://github.com/Xenon130/quantum.git`
@@ -20,7 +22,8 @@ There are four different ways to run the application using the scripts included 
  * run `./start.sh pm2`
  * run `./stop.sh` to shutdown
 
-### docker dev setup (Proxy + docker/source_on_host + PM2 + NodeJS + MongDB)
+### docker dev setup
+_Proxy + docker/source_on_host + PM2 + NodeJS + MongDB_
 
  * setup mongodb server (e.g. Atlas)
  * setup docker on host: https://docs.docker.com/get-docker/
@@ -30,7 +33,8 @@ There are four different ways to run the application using the scripts included 
  * configure proxy server
  * run `./start.sh docker`
 
-### docker production setup (Proxy + docker/source_in_container + PM2 + NodeJS + MongDB, source on HOST)
+### docker production setup
+_Proxy + docker/source_in_container + PM2 + NodeJS + MongDB_
 
  * setup mongodb server (e.g. Atlas)
  * setup docker on host: https://docs.docker.com/get-docker/
@@ -40,6 +44,9 @@ There are four different ways to run the application using the scripts included 
  * create secrets.env from template
  * configure proxy server / ALB
  * deploy container instances
+
+
+***
 
 
 ## Authentication & Secrets
