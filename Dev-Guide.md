@@ -114,15 +114,14 @@ Clone the Quantum github repository in a single folder, such as ~/repositories
 Follow steps to build and deploy the container on localhost. Shared Drives feature of Docker is used to create a developer environment, where in the changes in your code are reflected on the docker container running locally on your computer.
 
     cd ~/repositories/quantum
-    docker build -t quantum-app .
-    npm install
-    docker run -d -t --name quantum --cap-add SYS_PTRACE -v /proc:/host/proc:ro -v /sys:/host/sys:ro -v $(pwd):/node/ -p 80:80 -p 443:443 quantum-app
+    ./setup.sh
+    ./start.sh docker
 
 The UI should be up and running on: https://<span></span>localhost. Click on Login to get started.
 
 Notes:
 
-1. $(pwd) is the present working directory which over here is the path on your local machine to quantum repository. Windows users can replace $(pwd) with the absolute path to the quantum directory.
+1. `$(pwd)` is the present working directory which over here is the path on your local machine to quantum repository. Windows users can replace $(pwd) with the absolute path to the quantum directory.
 
 2. For Windows users, enable Shared Drives in Docker settings to use the above docker run command.
 
