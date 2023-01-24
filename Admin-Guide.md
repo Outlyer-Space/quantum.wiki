@@ -1,34 +1,41 @@
 This page documents how to install and admin Quantum. 
 
 ## Installation
-### minimal dev setup
 
- * install mongdb on localhost
- * clone the github repo
- * run ./start.sh debug
+There are four different ways to run the application using the scripts included in the repo. 
 
-### minimal use setup
+### minimal dev setup (NodeJS + MongDB)
 
- * setup mongodb server (e.g. Atlas)
- * clone the github repo
+ * install mongdb on localhost https://www.mongodb.com/docs/manual/installation/
+ * clone the github repo: `git clone https://github.com/Xenon130/quantum.git`
+ * run `./start.sh debug`
+ * use `Ctrl-C` to shutdown
+
+### minimal use setup (Proxy + PM2 + NodeJS + MongDB)
+
+ * setup mongodb server / service (e.g. Atlas)
+ * clone the github repo: `git clone https://github.com/Xenon130/quantum.git`
  * create secrets.env from template
  * configure proxy server
- * run ./start.sh pm2
+ * run `./start.sh pm2`
+ * run `./stop.sh` to shutdown
 
-### production setup (single server)
+### docker dev setup (Proxy + docker/source_on_host + PM2 + NodeJS + MongDB)
 
  * setup mongodb server (e.g. Atlas)
- * clone the github repo
- * run ./setup.sh to buiild docker image
+ * setup docker on host: https://docs.docker.com/get-docker/
+ * clone the github repo: `git clone https://github.com/Xenon130/quantum.git`
+ * run `./setup.sh` to build docker image
  * create secrets.env from template
  * configure proxy server
- * run ./start docker
+ * run `./start.sh docker`
 
-### production setup (server cluster)
+### docker production setup (Proxy + docker/source_in_container + PM2 + NodeJS + MongDB, source on HOST)
 
  * setup mongodb server (e.g. Atlas)
+ * setup docker on host: https://docs.docker.com/get-docker/
  * clone the github repo
- * run ./setup.sh to buiild docker image
+ * run `./setup.sh` to build docker image
  * upload image to container service
  * create secrets.env from template
  * configure proxy server / ALB
