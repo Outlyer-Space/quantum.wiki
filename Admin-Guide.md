@@ -108,4 +108,6 @@ Run the image locally, exposing ports and loading your secrets file into the env
 
 ## Administration
 
-### User Roles - the first time a user logs in they will be given the "VIP" (observer) role only. Use the User Admin menu (top-right) to assign additional roles.
+### User Roles
+
+The first time a user logs in they will be given the "VIP" (observer) role only. Use the User Admin menu (top-right) to assign additional roles.
